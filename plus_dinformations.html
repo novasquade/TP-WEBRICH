@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>TpWeb</title>
+    <!--Insérer le flavicon-->
+    <link rel="shortcut icon" href="Icone.png">
+    <!--link CSS-->
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+    <a href="index.html"><img src="LogoGI.jpg" width="250" height="180" alt="Logo"></a>
+    <div class="info-container">
+        <!-- Titre principal -->
+        <div class="info-title">Plus d'informations</div>
+        <!-- Site internet en direct (au lieu de la capture) -->
+        <iframe src="https://www.univ-ubs.fr/fr/index.html" class="info-header-img" style="height: 600px; border: 1px solid #ccc; width: 100vw; margin-left: calc(-50vw + 50%); position: relative;"></iframe>
+        <!-- Lien vers le site -->
+        <p>Découvrir plus d'informations sur notre site : <a href="https://www.ensibs.fr" class="info-site-link" style="display:inline;">ensibs.fr</a></p>
+        <!-- Section Nous contacter -->
+        <div class="info-section-title">Nous contacter</div>
+        
+        <p id="xxx">Retrouvez-nous sur notre site de Lorient!</p>
+         <!-- Bouton -->
+        <button id="button-retrouvez" onclick="AffichageTexte()">Retrouvez-nous!</button>
+
+        <!-- Section Dernière consultation -->
+        <div class="info-section-title">Dernière consultation</div>
+        <button id="btn-date" class="info-btn-date">Cliquer ici.</button>
+        <div id="date-display" class="info-date-display"></div>
+    </div>
+
+    <script src="plus_dinformations.js"></script>
+</body>
+</html>

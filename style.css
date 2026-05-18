@@ -1,0 +1,643 @@
+.containerleftright{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto;
+}
+.left, .right{
+    width: 60%;
+    padding: 5px;
+}
+.button-container{
+    width: 70%;
+    margin: auto;
+}
+.button-style{
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 4px;
+    cursor: pointer;
+    font-weight: bold;
+     display: inline-block;
+     width: 205px;
+}
+body, html {
+    height: 100%;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+}
+.main{
+display:flex;
+    flex : 1; /*nombre de section après première section*/
+    width:70%;
+    margin: auto;
+}
+.content{
+    width:80%;
+    padding:20px;
+}
+    .sectionsleft{
+        width : 40%;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+.sectionsleft{
+    background-color: antiquewhite;
+    width: 230px;
+    padding : 10px;
+    margin:10px;
+}
+.containerceremony{
+width: 70%;
+margin: auto; /* Centre le contenu horizontalement*/
+}
+.button-ceremony{
+background-color: green;/* Couleur de fond du boutton*/
+color: white;/*Couleur du texte*/
+border: 5px solid black;/*Bordure dorée*/
+padding: 15px 40px;/* Espacement intérieur*/
+text-align: center;/*Alignement du texte*/
+font-size: 18px;/*Taille de la police*/
+font-weight: bold;/* Poids de la police*/
+margin: 10px 60px;/*Marges*/
+border-radius: 10px;/* 10: coins arrondis*/
+box-shadow: 0 10px 15px green;/* 0:effet, Ombre*/
+font-family: 'Times New Roman';/* Typographie*/
+}
+
+/* ── admission.html ─────────────────────────────────────── */
+.logo-link          { display: inline-block; margin: 12px 20px; }
+.logo-link img      { width: 180px; height: auto; }
+
+.containeradmission {
+    max-width: 960px;
+    margin: 20px auto 60px auto;
+    padding: 0 24px;
+}
+
+/* ── titres page admission ─────────────────────────────── */
+.containeradmission h1 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 28px 0 4px;
+}
+.containeradmission h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 28px 0 8px;
+}
+.containeradmission p  { margin: 4px 0 8px; }
+
+/* ── tableaux admission ────────────────────────────────── */
+.containeradmission table {
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* caption commun */
+.containeradmission caption {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2e7d32;
+    text-align: center;
+    padding: 6px 0 4px;
+    caption-side: top;
+}
+
+/* table calendrier admission (pleine largeur) */
+.table-admission          { width: 100%; }
+.table-admission th,
+.table-admission td       { border: 1px solid #222; padding: 4px 8px; text-align: left; }
+.table-admission th       { font-weight: 700; }
+
+/* table programme de formation (compacte) */
+.table-formation          { border: 1px solid #222; }
+.table-formation th,
+.table-formation td       { border: 1px solid #222; padding: 4px 10px; }
+.table-formation th       { font-weight: 700; }
+
+/* table calendrier alternance */
+.table-alternance         { width: 100%; font-size: 12px; }
+.table-alternance th,
+.table-alternance td      { border: 1px solid #222; padding: 3px 6px; text-align: left; }
+.table-alternance th      { font-weight: 700; }
+
+/* ── chiffres clés ─────────────────────────────────────── */
+.chiffres-cles {
+    background: #add8e6;
+    text-align: center;
+    padding: 18px;
+    margin: 24px 0 16px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ── actualités ────────────────────────────────────────── */
+.actu-titre {
+    font-size: 20px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 24px 0 14px;
+}
+.btn-actu {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 8px;
+    padding: 10px 28px;
+    border: 2px solid #222;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    color: #222;
+}
+.btn-actu:hover { background: #f5f5f5; }
+
+/* ── lien retour ───────────────────────────────────────── */
+.retour-lien {
+    display: inline-block;
+    margin-top: 32px;
+    font-size: 13px;
+    color: #2e7d32;
+    text-decoration: none;
+}
+.retour-lien:hover { text-decoration: underline; }
+
+    /* ── reset léger ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      color: #222;
+      background: #fff;
+    }
+
+    /* ── logo ───────────────────────────────────────────── */
+    .logo-link { display: inline-block; margin: 12px 20px; }
+    .logo-link img {
+      width: 180px;
+      height: auto;
+    }
+
+    /* ── conteneur principal ────────────────────────────── */
+    .containeradmission {
+      max-width: 960px;
+      margin: 20px auto 60px auto;
+      padding: 0 24px;
+    }
+
+    /* ── titres ─────────────────────────────────────────── */
+    h1 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 28px 0 4px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 28px 0 8px;
+    }
+    h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #2e7d32;
+      text-align: center;
+      margin: 16px 0 8px;
+    }
+    p { margin: 4px 0 8px; }
+
+    /* ── tableaux ───────────────────────────────────────── */
+    table {
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    /* Table calendrier admission (4 colonnes, largeur pleine) */
+    .table-admission {
+      width: 100%;
+    }
+    .table-admission th,
+    .table-admission td {
+      border: 1px solid #222;
+      padding: 4px 8px;
+      text-align: left;
+    }
+    .table-admission th { font-weight: 700; }
+
+    /* Table programme de formation (2 colonnes, petite) */
+    .table-formation {
+      border: 1px solid #222;
+    }
+    .table-formation th,
+    .table-formation td {
+      border: 1px solid #222;
+      padding: 4px 10px;
+    }
+    .table-formation th { font-weight: 700; }
+    .table-formation td:first-child { white-space: nowrap; }
+
+    /* Table calendrier alternance */
+    .table-alternance {
+      width: 100%;
+      font-size: 12px;
+    }
+    .table-alternance th,
+    .table-alternance td {
+      border: 1px solid #222;
+      padding: 3px 6px;
+      text-align: left;
+    }
+    .table-alternance th { font-weight: 700; }
+
+    /* ── listes ─────────────────────────────────────────── */
+    ul, ol { margin: 4px 0 12px 24px; }
+    li { margin-bottom: 2px; }
+
+    /* ── chiffres clés ──────────────────────────────────── */
+    .chiffres-cles {
+      background: #add8e6;
+      text-align: center;
+      padding: 18px;
+      margin: 24px 0 16px;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* ── actualités ─────────────────────────────────────── */
+    .actu-titre {
+      font-size: 20px;
+      font-weight: 900;
+      text-align: center;
+      text-transform: uppercase;
+      margin: 24px 0 14px;
+    }
+    .btn-actu {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 8px;
+      padding: 10px 28px;
+      border: 2px solid #222;
+      background: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      color: #222;
+    }
+    .btn-actu:hover { background: #f5f5f5; }
+
+    /* ── lien retour ─────────────────────────────────────── */
+    .retour-lien {
+      display: inline-block;
+      margin-top: 32px;
+      font-size: 13px;
+      color: #2e7d32;
+      text-decoration: none;
+    }
+    .retour-lien:hover { text-decoration: underline; }
+
+/* ── plus d'informations.html ────────────────────────────── */
+.info-container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.info-logo-top {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.info-header-img {
+    width: 100%;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.info-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.info-site-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.info-section-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.info-contact-text {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.info-btn-retrouvez {
+    background-color: #add8e6;
+    border: 3px solid #000;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+.info-address-banner {
+    background-color: #337ab7;
+    color: white;
+    padding: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px 0;
+    display: none; /* Hidden by default */
+}
+
+.info-btn-date {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.info-date-display {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ── ubs.html (Galerie Composantes) ─────────────────────── */
+.ubs-page {
+    background-color: #001f3f !important; /* Bleu très foncé */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: block;
+}
+
+.ubs-page .top-UBS {
+    background-color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+.ubs-page .top-UBS h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.ubs-page .photo-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ubs-page .photo-container {
+    width: 250px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.ubs-page .photo-container:hover {
+    transform: scale(1.05);
+}
+
+.ubs-page .photo-container img {
+    width: 100%;
+    height: 160px; /* Fixe la même hauteur pour toutes les images */
+    object-fit: cover; /* Remplit le cadre sans déformer l'image */
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+.ubs-page .titre {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    display: none;
+}
+
+.ubs-page .description-section {
+    background-color: white;
+    color: #000080;
+    width: 80%;
+    margin: 20px auto 50px;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.ubs-page #description-text {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+/* ===== ENSIBS PAGE ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 100%;
+    flex: 1;
+}
+
+nav {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin-bottom: 10px;
+}
+
+nav ul li a.btn {
+    display: block;
+    background-color: #004d00;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+nav ul li a.btn:hover {
+    background-color: #008000;
+}
+
+article {
+    padding: 40px;
+    line-height: 1.6;
+}
+
+article h1 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+footer {
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE DESKTOP ===== */
+@media (min-width: 600px) {
+    .container {
+        grid-template-columns: 20% 80%;
+        grid-template-rows: none;
+    }
+
+    nav {
+        order: 1;
+    }
+
+    article {
+        order: 2;
+    }
+}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+
+        .media-header {
+            padding: 20px;
+        }
+
+        .media-header img {
+            width: 200px;
+        }
+
+        .media-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 40px 0;
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            padding: 0 20px 60px;
+        }
+
+        .video {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 560px;
+            max-width: 100%;
+        }
+
+        .video img {
+            width: 100%;
+            border: 2px solid #000;
+            margin-bottom: 20px;
+        }
+
+        #button-média {
+            background-color: #add8e6; /* Bleu clair */
+            color: #000;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 3px solid #000;
+            font-weight: bold;
+            font-size: 18px;
+            text-align: center;
+            width: 300px;
+            transition: background-color 0.3s;
+        }
+
+        #button-média:hover {
+            background-color: #87ceeb;
+        }
+
+        @media (max-width: 1200px) {
+            .video {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .video {
+                width: 100%;
+            }
+        }
